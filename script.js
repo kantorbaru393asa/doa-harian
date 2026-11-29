@@ -31,7 +31,7 @@ const daftarDoa = [
     "Ya Allah, ridhailah setiap langkah kaki {NAMA} hari ini, karena hanya dengan ridha-Mu hidupnya akan menjadi tenang dan bahagia."
 ];
 
-const URL_GOOGLE_SHEET = "https://google.com";
+const URL_GOOGLE_SHEET = "https://script.google.com/macros/s/AKfycbx7npvPBIjULwDy33GwIZcuoZdg7EIPmIgZvzQWnmzVLQ-PBvcq_EshrW5-Ho72-LYWEg/exec";
 
 let doaAktif = "";
 
@@ -61,6 +61,7 @@ function deteksiPerangkat() {
     if (/Linux/i.test(ua)) return "PC Linux";
     return "Perangkat Lainnya";
 }
+
 async function deteksiLokasiKota() {
     try {
         const controller = new AbortController();
@@ -81,9 +82,8 @@ async function deteksiLokasiKota() {
         return "Tidak terdeteksi";
     }
 }
-
 async function kirimKeGoogleSheet(tanggal, jam, nama, doa) {
-    if (!URL_GOOGLE_SHEET || URL_GOOGLE_SHEET === "https://script.google.com/macros/s/AKfycbx7npvPBIjULwDy33GwIZcuoZdg7EIPmIgZvzQWnmzVLQ-PBvcq_EshrW5-Ho72-LYWEg/exec") return;
+    if (!URL_GOOGLE_SHEET || URL_GOOGLE_SHEET === "https://google.com") return;
 
     const perangkat = deteksiPerangkat();
     const lokasi = await deteksiLokasiKota();
