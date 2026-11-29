@@ -31,7 +31,7 @@ const daftarDoa = [
     "Ya Allah, ridhailah setiap langkah kaki {NAMA} hari ini, karena hanya dengan ridha-Mu hidupnya akan menjadi tenang dan bahagia."
 ];
 
-const URL_GOOGLE_SHEET = "https://script.google.com/macros/s/AKfycbx7npvPBIjULwDy33GwIZcuoZdg7EIPmIgZvzQWnmzVLQ-PBvcq_EshrW5-Ho72-LYWEg/exec";
+const URL_GOOGLE_SHEET = "https://script.google.com/macros/s/AKfycbzgNkLjXOsztkwoB_vDgP0zkUT4-1lP77y6BdEyhvDf1fRymHhS_YLJOOihBKerQMjQBA/exec";
 
 let doaAktif = "";
 
