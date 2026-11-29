@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Doa Harian Islami</title>
+    <!-- Menghubungkan ke file CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="kartu">
+        <div class="salam">Assalamu'alaikum Warahmatullahi Wabarakatuh</div>
+        <h1>Doa Harian</h1>
+        <p class="subjudul">Tuliskan nama Anda untuk mengaminkan untaian doa kebaikan hari ini.</p>
+        
+        <input type="text" id="inputNama" placeholder="Masukkan nama Anda...">
+        <button class="btn-utama" onclick="dapatkanDoa()">Buka Doa Hari Ini</button>
+
+        <div id="notifTunggu" class="notif-tunggu"></div>
+
+        <div id="wadahHasil" class="wadah-hasil">
+            <div class="kotak-doa">
+                <span id="teksDoa"></span>
+                <span class="amin">Aamiin Ya Rabbal 'Alamin.</span>
+            </div>
+            <div class="grup-tombol">
+                <button class="btn-sekunder btn-salin" id="btnSalin" onclick="salinDoa()">Salin Doa</button>
+            </div>
+            <div id="infoSiklus" class="info-siklus"></div>
+        </div>
+    </div>
+
+    <!-- Menghubungkan ke file JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,145 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #ecfdf5 0%, #d1fae5 100%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    padding: 20px;
+}
+
+.kartu {
+    background-color: #ffffff;
+    padding: 35px 28px;
+    border-radius: 18px;
+    box-shadow: 0 12px 30px rgba(6, 78, 59, 0.1);
+    width: 100%;
+    max-width: 420px;
+    text-align: center;
+    border-top: 6px solid #059669;
+}
+
+.salam {
+    font-size: 13px;
+    font-weight: 600;
+    color: #059669;
+    letter-spacing: 0.5px;
+    margin-bottom: 6px;
+}
+
+h1 {
+    color: #064e3b;
+    margin-top: 0;
+    margin-bottom: 8px;
+    font-size: 26px;
+}
+
+.subjudul {
+    color: #64748b;
+    font-size: 14px;
+    margin-bottom: 24px;
+    line-height: 1.5;
+}
+
+input {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 13px 16px;
+    margin-bottom: 14px;
+    border: 1.5px solid #cbd5e1;
+    border-radius: 10px;
+    font-size: 15px;
+    outline: none;
+    transition: border-color 0.2s;
+}
+
+input:focus {
+    border-color: #059669;
+}
+
+.btn-utama {
+    background-color: #059669;
+    color: white;
+    border: none;
+    padding: 13px 20px;
+    border-radius: 10px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    width: 100%;
+    transition: background-color 0.2s;
+}
+
+.btn-utama:hover {
+    background-color: #047857;
+}
+
+.notif-tunggu {
+    display: none;
+    margin-top: 16px;
+    padding: 12px 14px;
+    background-color: #fef3c7;
+    border: 1px solid #fde68a;
+    color: #92400e;
+    border-radius: 10px;
+    font-size: 13px;
+    font-weight: 500;
+    line-height: 1.4;
+}
+
+.wadah-hasil {
+    display: none;
+    margin-top: 24px;
+}
+
+.kotak-doa {
+    padding: 20px;
+    background-color: #f0fdf4;
+    border-left: 4px solid #059669;
+    border-radius: 10px;
+    text-align: left;
+    color: #1e293b;
+    line-height: 1.7;
+    font-size: 15px;
+}
+
+.amin {
+    display: block;
+    margin-top: 10px;
+    font-weight: 600;
+    color: #065f46;
+    font-style: italic;
+}
+
+.grup-tombol {
+    display: flex;
+    gap: 10px;
+    margin-top: 12px;
+}
+
+.btn-sekunder {
+    flex: 1;
+    padding: 10px;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    border: none;
+    transition: opacity 0.2s;
+}
+
+.btn-sekunder:hover {
+    opacity: 0.9;
+}
+
+.btn-salin {
+    background-color: #e2e8f0;
+    color: #334155;
+}
+
+.info-siklus {
+    margin-top: 12px;
+    font-size: 12px;
+    color: #64748b;
+}
